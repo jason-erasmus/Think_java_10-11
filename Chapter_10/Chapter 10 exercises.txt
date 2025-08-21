@@ -1,0 +1,26 @@
+Exercise 1:
+1. Exercise 1 diagram.png
+
+2. Output
+    15
+    5
+    1
+    2
+
+3.	Mutable, because blank is an instance of the Points class which means (x, y) can be changed.
+
+Exercise 2:
+1. Exercise 2 diagram_1.png
+
+2. Exercise 2 diagram_2.png
+
+3. 5.0
+
+Exercie 3:
+1.Exercise 3 diagram.png
+
+2. Output:
+    (5, 8)
+    (5, 8)
+
+3. No, because everytime findCenter is called it creates a new Point.
